@@ -39,7 +39,9 @@ VLESS، VMess، Trojan، Shadowsocks و WireGuard
 
 | پلتفرم | آخرین نسخه | پیش‌نیاز | فایل |
 | --- | --- | --- | --- |
-| اندروید | **۱٫۲۴** | اندروید ۷ به بالا · ARM64 | [دانلود APK](https://github.com/ConfigPlus2026/v2Plus/releases/download/v1.24/v2Plus-1.24-arm64.apk) |
+| اندروید | **۱٫۲۴** | اندروید ۷ به بالا · ARM64 | [وضعیت انتشار](https://github.com/ConfigPlus2026/v2Plus/releases) |
+
+فایل دانلود نسخه ۱٫۲۴ در حال آماده‌سازی است. وضعیت انتشار را از بخش Releases دنبال کنید.
 
 تمام نسخه‌های موجود، تغییرات و هش فایل‌ها در بخش [Releases](https://github.com/ConfigPlus2026/v2Plus/releases) قرار دارند.
 

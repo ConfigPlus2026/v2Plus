@@ -39,7 +39,9 @@ Support depends on the transport and security settings of each configuration. Us
 
 | Platform | Latest version | Requirements | Package |
 | --- | --- | --- | --- |
-| Android | **1.24** | Android 7.0 or later · ARM64 | [Download APK](https://github.com/ConfigPlus2026/v2Plus/releases/download/v1.24/v2Plus-1.24-arm64.apk) |
+| Android | **1.24** | Android 7.0 or later · ARM64 | [Release status](https://github.com/ConfigPlus2026/v2Plus/releases) |
+
+The Android 1.24 download is being prepared. Check Releases for availability.
 
 See [Releases](https://github.com/ConfigPlus2026/v2Plus/releases) for available versions, changes and checksums.
 
