@@ -12,11 +12,23 @@
 
 **English** · **[فارسی](README.fa.md)**
 
-[**Download v2Plus**](https://github.com/ConfigPlus2026/v2Plus/releases/latest) · [All releases](https://github.com/ConfigPlus2026/v2Plus/releases) · [Report an issue](https://github.com/ConfigPlus2026/v2Plus/issues)
+[**Download v2Plus**](https://github.com/ConfigPlus2026/v2Plus/releases) · [All releases](https://github.com/ConfigPlus2026/v2Plus/releases) · [Report an issue](https://github.com/ConfigPlus2026/v2Plus/issues)
 
 </div>
 
 v2Plus is a VPN client and connection testing app. Import subscriptions or individual configurations, measure real connection performance, and connect using the route of your choice. Bring a compatible subscription or configuration from your service provider.
+
+## Download v2Plus · دانلود مستقیم
+
+<div align="center">
+<table>
+<tr><td colspan="2" align="center"><h3>Universal · همه معماری‌ها</h3>Choose this build if you are unsure which architecture your device uses.<br>اگر معماری دستگاه را نمی‌دانید، این گزینه مناسب شماست.<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">Preparing · در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td align="center" width="50%"><h3>ARM64 · arm64-v8a</h3>Modern phones (64-bit ARM)<br>گوشی‌های جدید (۶۴ بیت)<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">Preparing · در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>ARMv7 · armeabi-v7a</h3>Older phones (32-bit ARM)<br>گوشی‌های قدیمی (۳۲ بیت)<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">Preparing · در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td align="center" width="50%"><h3>x86_64</h3>64-bit Intel devices and emulators<br>دستگاه‌های اینتل ۶۴ بیت / شبیه‌ساز<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">Preparing · در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>x86</h3>32-bit Intel devices<br>دستگاه‌های اینتل ۳۲ بیت<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">Preparing · در حال آماده‌سازی</a><br><br></td></tr>
+</table>
+</div>
+
+**Requirements:** Android 7.0 or later for every build. All versions and checksums are listed in [Releases](https://github.com/ConfigPlus2026/v2Plus/releases).
 
 ## Features
 
@@ -34,16 +46,6 @@ Persian and English interfaces, light and dark themes, and flexible configuratio
 VLESS · VMess · Trojan · Shadowsocks · WireGuard
 
 Support depends on the transport and security settings of each configuration. Use compatible encrypted configurations and a valid TLS setup.
-
-## Download
-
-| Platform | Latest version | Requirements | Package |
-| --- | --- | --- | --- |
-| Android | **1.24** | Android 7.0 or later · ARM64 | [Release status](https://github.com/ConfigPlus2026/v2Plus/releases) |
-
-The Android 1.24 download is being prepared. Check Releases for availability.
-
-See [Releases](https://github.com/ConfigPlus2026/v2Plus/releases) for available versions, changes and checksums.
 
 ## Getting started
 

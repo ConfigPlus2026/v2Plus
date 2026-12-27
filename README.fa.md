@@ -11,13 +11,25 @@
 
 **فارسی** · **[English](README.md)**
 
-[**دانلود آخرین نسخه**](https://github.com/ConfigPlus2026/v2Plus/releases/latest) · [همه نسخه‌ها](https://github.com/ConfigPlus2026/v2Plus/releases) · [گزارش مشکل](https://github.com/ConfigPlus2026/v2Plus/issues)
+[**دانلود آخرین نسخه**](https://github.com/ConfigPlus2026/v2Plus/releases) · [همه نسخه‌ها](https://github.com/ConfigPlus2026/v2Plus/releases) · [گزارش مشکل](https://github.com/ConfigPlus2026/v2Plus/issues)
 
 </div>
 
 <div dir="rtl" align="right">
 
 v2Plus یک اپلیکیشن اتصال VPN و تست کیفیت کانفیگ‌هاست. لینک اشتراک یا کانفیگ خود را وارد کنید، پینگ واقعی مسیرها را بررسی کنید و به کانفیگ دلخواهتان متصل شوید. برای استفاده، به اشتراک یا کانفیگ سازگار از ارائه‌دهندهٔ سرویس خود نیاز دارید.
+
+## دانلود مستقیم v2Plus
+
+<div align="center">
+<table>
+<tr><td colspan="2" align="center"><h3>Universal · همه معماری‌ها</h3>اگر معماری گوشی را نمی‌دانید، این نسخه را انتخاب کنید.<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td align="center" width="50%"><h3>ARM64 · arm64-v8a</h3>گوشی‌های جدید (۶۴ بیت)<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>ARMv7 · armeabi-v7a</h3>گوشی‌های قدیمی (۳۲ بیت)<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td align="center" width="50%"><h3>x86_64</h3>دستگاه‌های اینتل ۶۴ بیت / شبیه‌ساز<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>x86</h3>دستگاه‌های اینتل ۳۲ بیت<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
+</table>
+</div>
+
+**پیش‌نیاز همه نسخه‌ها:** اندروید ۷ به بالا. برای نسخه‌های قدیمی‌تر برنامه و تاریخچه تغییرات به [Releases](https://github.com/ConfigPlus2026/v2Plus/releases) مراجعه کنید.
 
 ## امکانات برنامه
 
@@ -34,16 +46,6 @@ v2Plus یک اپلیکیشن اتصال VPN و تست کیفیت کانفیگ‌
 VLESS، VMess، Trojan، Shadowsocks و WireGuard
 
 سازگاری به نوع ترنسپورت و تنظیمات امنیتی کانفیگ بستگی دارد. از کانفیگ‌های رمزگذاری‌شده و تنظیمات معتبر TLS استفاده کنید.
-
-## دانلود برنامه
-
-| پلتفرم | آخرین نسخه | پیش‌نیاز | فایل |
-| --- | --- | --- | --- |
-| اندروید | **۱٫۲۴** | اندروید ۷ به بالا · ARM64 | [وضعیت انتشار](https://github.com/ConfigPlus2026/v2Plus/releases) |
-
-فایل دانلود نسخه ۱٫۲۴ در حال آماده‌سازی است. وضعیت انتشار را از بخش Releases دنبال کنید.
-
-تمام نسخه‌های موجود، تغییرات و هش فایل‌ها در بخش [Releases](https://github.com/ConfigPlus2026/v2Plus/releases) قرار دارند.
 
 ## راهنمای استفاده
 
