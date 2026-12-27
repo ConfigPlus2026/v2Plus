@@ -53,7 +53,13 @@ VLESS، VMess، Trojan، Shadowsocks و WireGuard
 
 ## تصاویر برنامه
 
-<div align="center"><img src="assets/import-fa.png" alt="افزودن کانفیگ یا اشتراک" width="260"></div>
+<div align="center">
+<img src="assets/configs-fa.png" alt="فهرست کانفیگ‌ها در حالت تیره" width="245">
+<img src="assets/configs-en.png" alt="فهرست کانفیگ‌ها به زبان انگلیسی" width="245">
+<img src="assets/settings-en.png" alt="تنظیمات تست اتصال" width="245">
+</div>
+
+تصاویر از اجرای نسخه اندروید در شبیه‌ساز با کانفیگ‌های نمونه گرفته شده‌اند.
 
 ## پشتیبانی
 

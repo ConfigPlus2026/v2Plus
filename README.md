@@ -52,7 +52,13 @@ See [Releases](https://github.com/ConfigPlus2026/v2Plus/releases) for available 
 
 ## Screenshots
 
-<div align="center"><img src="assets/import-fa.png" alt="Import a configuration or subscription" width="260"></div>
+<div align="center">
+<img src="assets/configs-en.png" alt="Configuration list in English" width="245">
+<img src="assets/configs-fa.png" alt="Persian configuration list in dark mode" width="245">
+<img src="assets/settings-en.png" alt="Real Delay settings" width="245">
+</div>
+
+Screenshots from the released Android app running in an emulator with example configurations.
 
 ## Support
 
