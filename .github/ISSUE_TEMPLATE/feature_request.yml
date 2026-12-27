@@ -1,0 +1,10 @@
+name: Feature request / پیشنهاد قابلیت
+description: Suggest an improvement for v2Plus
+title: "[Feature] "
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your suggestion / پیشنهاد شما
+    validations:
+      required: true
