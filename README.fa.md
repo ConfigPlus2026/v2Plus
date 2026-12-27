@@ -23,9 +23,9 @@ v2Plus یک اپلیکیشن اتصال VPN و تست کیفیت کانفیگ‌
 
 <div align="center">
 <table>
-<tr><td colspan="2" align="center"><h3>Universal · همه معماری‌ها</h3>اگر معماری گوشی را نمی‌دانید، این نسخه را انتخاب کنید.<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
-<tr><td align="center" width="50%"><h3>ARM64 · arm64-v8a</h3>گوشی‌های جدید (۶۴ بیت)<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>ARMv7 · armeabi-v7a</h3>گوشی‌های قدیمی (۳۲ بیت)<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
-<tr><td align="center" width="50%"><h3>x86_64</h3>دستگاه‌های اینتل ۶۴ بیت / شبیه‌ساز<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>x86</h3>دستگاه‌های اینتل ۳۲ بیت<br><br><b>v1.24</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td colspan="2" align="center"><h3>Universal · همه معماری‌ها</h3>اگر معماری گوشی را نمی‌دانید، این نسخه را انتخاب کنید.<br><br><b>v1.24 · 130 MiB</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td align="center" width="50%"><h3>ARM64 · arm64-v8a</h3>گوشی‌های جدید (۶۴ بیت)<br><br><b>v1.24 · 43 MiB</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>ARMv7 · armeabi-v7a</h3>گوشی‌های قدیمی (۳۲ بیت)<br><br><b>v1.24 · 44 MiB</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
+<tr><td align="center" width="50%"><h3>x86_64</h3>دستگاه‌های اینتل ۶۴ بیت / شبیه‌ساز<br><br><b>v1.24 · 45 MiB</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td><td align="center" width="50%"><h3>x86</h3>دستگاه‌های اینتل ۳۲ بیت<br><br><b>v1.24 · 46 MiB</b><br><a href="https://github.com/ConfigPlus2026/v2Plus/releases">در حال آماده‌سازی</a><br><br></td></tr>
 </table>
 </div>
 
