@@ -1,0 +1,19 @@
+name: Publish verified Universal APK
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Assemble and verify signed APK
+        run: |
+          set -euo pipefail
+          gh release download transfer-124-x86 --pattern 'part-*' --dir parts
+          file=v2Plus-1.24-x86.apk
+          cat parts/part-* > "$file"
+          echo "10b1255645b364990773779f1493acf8772e3048f8020af092b0db3817268091  $file" | sha256sum -c -
+          gh release upload v1.24 "$file" --clobber
